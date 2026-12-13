@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ishann-create/ishann-create/main/assets/hero.svg" alt="Ishan Mondal" width="100%">
+<img src="https://raw.githubusercontent.com/ishann-create/ishann-create/main/assets/hero.svg" alt="KAI" width="100%">
 
 <code>TypeScript</code> · <code>JavaScript</code> · <code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>Tailwind</code> · <code>SQLite</code>
 
